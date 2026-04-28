@@ -1,0 +1,109 @@
+{
+  "color": {
+    "primitive": {
+      "lime": {
+        "50":  { "value": "#F5FFB3", "description": "Lime 50 — lightest tint" },
+        "100": { "value": "#EAFF6B", "description": "Lime 100" },
+        "200": { "value": "#D9FF26", "description": "Lime 200" },
+        "300": { "value": "#CCFF00", "description": "Lime 300" },
+        "400": { "value": "#BBEE00", "description": "Lime 400" },
+        "500": { "value": "#AAEE00", "description": "Lime 500 — brand primary" },
+        "600": { "value": "#88CC00", "description": "Lime 600" },
+        "700": { "value": "#669900", "description": "Lime 700" },
+        "800": { "value": "#446600", "description": "Lime 800" },
+        "900": { "value": "#223300", "description": "Lime 900" },
+        "950": { "value": "#111A00", "description": "Lime 950 — darkest shade" }
+      },
+      "navy": {
+        "50":  { "value": "#EEF2F8", "description": "Navy 50 — lightest tint" },
+        "100": { "value": "#D5DEF0", "description": "Navy 100" },
+        "200": { "value": "#AABDD9", "description": "Navy 200" },
+        "300": { "value": "#7F9BC2", "description": "Navy 300" },
+        "400": { "value": "#557AAB", "description": "Navy 400" },
+        "500": { "value": "#3A5E8E", "description": "Navy 500" },
+        "600": { "value": "#244572", "description": "Navy 600" },
+        "700": { "value": "#173052", "description": "Navy 700" },
+        "800": { "value": "#0D1B2D", "description": "Navy 800 — brand background" },
+        "900": { "value": "#070E18", "description": "Navy 900" },
+        "950": { "value": "#030710", "description": "Navy 950 — darkest shade" }
+      },
+      "neutral": {
+        "0":   { "value": "#FFFFFF", "description": "Pure white" },
+        "50":  { "value": "#F9FAFB", "description": "Neutral 50" },
+        "100": { "value": "#F3F4F6", "description": "Neutral 100" },
+        "200": { "value": "#E5E7EB", "description": "Neutral 200" },
+        "300": { "value": "#D1D5DB", "description": "Neutral 300" },
+        "400": { "value": "#9CA3AF", "description": "Neutral 400" },
+        "500": { "value": "#6B7280", "description": "Neutral 500" },
+        "600": { "value": "#4B5563", "description": "Neutral 600" },
+        "700": { "value": "#374151", "description": "Neutral 700" },
+        "800": { "value": "#1F2937", "description": "Neutral 800" },
+        "900": { "value": "#111827", "description": "Neutral 900" },
+        "1000": { "value": "#000000", "description": "Pure black" }
+      },
+      "success": {
+        "300": { "value": "#6EE7A0", "description": "Success light" },
+        "500": { "value": "#22C55E", "description": "Success base" },
+        "700": { "value": "#15803D", "description": "Success dark" }
+      },
+      "warning": {
+        "300": { "value": "#FCD34D", "description": "Warning light" },
+        "500": { "value": "#F59E0B", "description": "Warning base" },
+        "700": { "value": "#B45309", "description": "Warning dark" }
+      },
+      "error": {
+        "300": { "value": "#FCA5A5", "description": "Error light" },
+        "500": { "value": "#EF4444", "description": "Error base" },
+        "700": { "value": "#B91C1C", "description": "Error dark" }
+      },
+      "info": {
+        "300": { "value": "#93C5FD", "description": "Info light" },
+        "500": { "value": "#3B82F6", "description": "Info base" },
+        "700": { "value": "#1D4ED8", "description": "Info dark" }
+      }
+    },
+    "semantic": {
+      "brand": {
+        "primary":    { "value": "{color.primitive.lime.500}",  "description": "Primary brand colour — Dravintel lime" },
+        "primary-hover": { "value": "{color.primitive.lime.400}", "description": "Primary hover state" },
+        "primary-active": { "value": "{color.primitive.lime.600}", "description": "Primary active/pressed state" },
+        "background": { "value": "{color.primitive.navy.800}", "description": "Brand background — Dravintel navy" }
+      },
+      "background": {
+        "default":  { "value": "{color.primitive.navy.800}", "description": "Base page background" },
+        "subtle":   { "value": "{color.primitive.navy.900}", "description": "Recessed / deeper section" },
+        "surface":  { "value": "{color.primitive.navy.700}", "description": "Elevated surface (cards, panels)" },
+        "overlay":  { "value": "{color.primitive.navy.950}", "description": "Modal / drawer backdrop" },
+        "accent":   { "value": "{color.primitive.lime.500}",  "description": "Accent highlight background" }
+      },
+      "text": {
+        "primary":    { "value": "#FFFFFF",                    "description": "Primary text on dark backgrounds" },
+        "secondary":  { "value": "rgba(255, 255, 255, 0.70)", "description": "Supporting / label text" },
+        "muted":      { "value": "rgba(255, 255, 255, 0.45)", "description": "Placeholder, caption text" },
+        "disabled":   { "value": "rgba(255, 255, 255, 0.25)", "description": "Disabled state text" },
+        "accent":     { "value": "{color.primitive.lime.500}", "description": "Highlighted / accent text" },
+        "inverse":    { "value": "{color.primitive.navy.800}", "description": "Text on light backgrounds" },
+        "on-accent":  { "value": "{color.primitive.navy.800}", "description": "Text placed on lime/accent backgrounds" },
+        "link":       { "value": "{color.primitive.lime.400}", "description": "Hyperlink text" },
+        "link-hover": { "value": "{color.primitive.lime.300}", "description": "Hyperlink hover state" }
+      },
+      "border": {
+        "default":  { "value": "rgba(255, 255, 255, 0.10)", "description": "Subtle divider / default border" },
+        "subtle":   { "value": "rgba(255, 255, 255, 0.06)", "description": "Very faint separator" },
+        "strong":   { "value": "rgba(255, 255, 255, 0.22)", "description": "Emphatic border" },
+        "accent":   { "value": "{color.primitive.lime.500}",  "description": "Focused / highlighted border" },
+        "error":    { "value": "{color.primitive.error.500}", "description": "Error state border" }
+      },
+      "status": {
+        "success":         { "value": "{color.primitive.success.500}", "description": "Success state" },
+        "success-subtle":  { "value": "{color.primitive.success.300}", "description": "Success subtle" },
+        "warning":         { "value": "{color.primitive.warning.500}", "description": "Warning state" },
+        "warning-subtle":  { "value": "{color.primitive.warning.300}", "description": "Warning subtle" },
+        "error":           { "value": "{color.primitive.error.500}",   "description": "Error state" },
+        "error-subtle":    { "value": "{color.primitive.error.300}",   "description": "Error subtle" },
+        "info":            { "value": "{color.primitive.info.500}",    "description": "Info state" },
+        "info-subtle":     { "value": "{color.primitive.info.300}",    "description": "Info subtle" }
+      }
+    }
+  }
+}

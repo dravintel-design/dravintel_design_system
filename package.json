@@ -1,0 +1,23 @@
+{
+  "name": "@dravintel/design-system",
+  "version": "1.0.0",
+  "description": "Dravintel Design System — design tokens, CSS utilities, and component styles",
+  "main": "css/tokens.css",
+  "files": [
+    "css/",
+    "tokens/"
+  ],
+  "scripts": {
+    "dev": "npx serve docs",
+    "start": "npx serve docs"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "dravintel",
+    "css"
+  ],
+  "author": "Dravintel Design",
+  "license": "UNLICENSED",
+  "private": true
+}

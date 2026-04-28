@@ -1,0 +1,44 @@
+{
+  "shadow": {
+    "none": {
+      "value": "none",
+      "description": "No shadow"
+    },
+    "xs": {
+      "value": "0 1px 2px 0 rgba(0, 0, 0, 0.30)",
+      "description": "XS — subtle lift (chip, tag)"
+    },
+    "sm": {
+      "value": "0 1px 3px 0 rgba(0, 0, 0, 0.40), 0 1px 2px -1px rgba(0, 0, 0, 0.30)",
+      "description": "SM — minor elevation (button)"
+    },
+    "md": {
+      "value": "0 4px 6px -1px rgba(0, 0, 0, 0.40), 0 2px 4px -2px rgba(0, 0, 0, 0.30)",
+      "description": "MD — card elevation"
+    },
+    "lg": {
+      "value": "0 10px 15px -3px rgba(0, 0, 0, 0.50), 0 4px 6px -4px rgba(0, 0, 0, 0.35)",
+      "description": "LG — floating panel"
+    },
+    "xl": {
+      "value": "0 20px 25px -5px rgba(0, 0, 0, 0.55), 0 8px 10px -6px rgba(0, 0, 0, 0.40)",
+      "description": "XL — dropdown, popover"
+    },
+    "2xl": {
+      "value": "0 25px 50px -12px rgba(0, 0, 0, 0.70)",
+      "description": "2XL — modal, dialog"
+    },
+    "inner": {
+      "value": "inset 0 2px 4px 0 rgba(0, 0, 0, 0.35)",
+      "description": "Inner — inset input / trough"
+    },
+    "accent-glow": {
+      "value": "0 0 0 3px rgba(170, 238, 0, 0.30)",
+      "description": "Lime glow — focus ring / accent highlight"
+    },
+    "accent-glow-lg": {
+      "value": "0 0 24px 4px rgba(170, 238, 0, 0.20)",
+      "description": "Large lime glow — hero accent elements"
+    }
+  }
+}

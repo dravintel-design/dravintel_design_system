@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dravintel Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/typography.css">
+<link rel="stylesheet" href="../css/components.css">
+<style>
+  body { padding: 0; }
+  .ds-nav { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--color-bg-overlay); border-bottom: 1px solid var(--color-border-default); padding: var(--spacing-4) var(--spacing-8); display: flex; align-items: center; justify-content: space-between; backdrop-filter: blur(12px); }
+  .ds-logo { display: flex; align-items: center; gap: var(--spacing-3); }
+  .ds-logo-icon { display: flex; align-items: flex-end; gap: 3px; height: 24px; }
+  .ds-logo-icon span { display: block; background: var(--color-lime-500); border-radius: 2px; }
+  .ds-logo-icon span:nth-child(1) { width: 6px; height: 14px; }
+  .ds-logo-icon span:nth-child(2) { width: 6px; height: 24px; }
+  .ds-logo-text { font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: var(--font-size-lg); letter-spacing: var(--letter-spacing-wide); }
+  .ds-logo-text .accent { color: var(--color-lime-500); }
+  .ds-version { font-size: var(--font-size-xs); color: var(--color-text-muted); background: var(--color-bg-surface); border: 1px solid var(--color-border-default); padding: var(--spacing-0-5) var(--spacing-2); border-radius: var(--border-radius-full); }
+  .ds-main { max-width: 1100px; margin: 0 auto; padding: var(--spacing-12) var(--spacing-8); }
+  .ds-section { margin-bottom: var(--spacing-16); }
+  .ds-section-title { font-family: var(--font-family-display); font-size: var(--font-size-2xs); font-weight: var(--font-weight-semibold); letter-spacing: var(--letter-spacing-widest); text-transform: uppercase; color: var(--color-lime-500); margin-bottom: var(--spacing-2); }
+  .ds-section-heading { font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); margin-bottom: var(--spacing-2); }
+  .ds-section-desc { color: var(--color-text-secondary); font-size: var(--font-size-base); margin-bottom: var(--spacing-8); max-width: 600px; }
+  .ds-divider { border: none; border-top: 1px solid var(--color-border-default); margin: var(--spacing-8) 0; }
+  .ds-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--spacing-4); }
+  .ds-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-4); }
+  .ds-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--spacing-4); }
+  .ds-token-name { font-family: var(--font-family-mono); font-size: var(--font-size-xs); color: var(--color-text-muted); margin-top: var(--spacing-1); }
+  .ds-token-value { font-family: var(--font-family-mono); font-size: var(--font-size-xs); color: var(--color-lime-500); }
+  /* PLACEHOLDER SECTIONS */
+  /* §HEADER§ */
+  /* §COLORS§ */
+  /* §TYPOGRAPHY§ */
+  /* §SPACING§ */
+  /* §COMPONENTS§ */
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="ds-nav">
+  <div class="ds-logo">
+    <div class="ds-logo-icon"><span></span><span></span></div>
+    <span class="ds-logo-text"><span class="accent">DRAV</span>INTEL</span>
+  </div>
+  <span class="ds-version">v1.0.0</span>
+</nav>
+
+<main class="ds-main">
+  <!-- HERO -->
+  <section class="ds-section" style="text-align:center;padding:var(--spacing-16) 0 var(--spacing-12);">
+    <p class="ds-section-title" style="justify-content:center;display:block;">Design System</p>
+    <h1 style="font-size:var(--font-size-7xl);font-weight:var(--font-weight-extrabold);letter-spacing:var(--letter-spacing-tighter);margin-bottom:var(--spacing-4);">
+      <span style="color:var(--color-lime-500);">DRAV</span>INTEL
+    </h1>
+    <p style="color:var(--color-text-secondary);font-size:var(--font-size-xl);max-width:520px;margin:0 auto var(--spacing-8);">A single source of truth for colour, typography, spacing, and components.</p>
+    <div style="display:flex;gap:var(--spacing-3);justify-content:center;flex-wrap:wrap;">
+      <span class="badge badge-accent">v1.0.0</span>
+      <span class="badge badge-default">CSS Custom Properties</span>
+      <span class="badge badge-default">Design Tokens</span>
+    </div>
+  </section>
+  <hr class="ds-divider">
+  <!-- COLORS -->
+  <section class="ds-section">
+    <p class="ds-section-title">Foundations</p>
+    <h2 class="ds-section-heading">Colour System</h2>
+    <p class="ds-section-desc">All colours are exposed as CSS custom properties. Primitive scales feed into semantic aliases used across components.</p>
+
+    <!-- Lime Scale -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-3);">Lime — Brand Primary</h3>
+    <div style="display:grid;grid-template-columns:repeat(11,1fr);gap:var(--spacing-1);margin-bottom:var(--spacing-8);">
+      <div><div style="height:56px;background:#F5FFB3;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">50</p><p class="ds-token-value">#F5FFB3</p></div>
+      <div><div style="height:56px;background:#EAFF6B;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">100</p><p class="ds-token-value">#EAFF6B</p></div>
+      <div><div style="height:56px;background:#D9FF26;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">200</p><p class="ds-token-value">#D9FF26</p></div>
+      <div><div style="height:56px;background:#CCFF00;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">300</p><p class="ds-token-value">#CCFF00</p></div>
+      <div><div style="height:56px;background:#BBEE00;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">400</p><p class="ds-token-value">#BBEE00</p></div>
+      <div style="position:relative;"><div style="height:56px;background:#AAEE00;border-radius:var(--border-radius-md);box-shadow:var(--shadow-accent-glow);"></div><p class="ds-token-name" style="color:var(--color-lime-500);">500 ★</p><p class="ds-token-value">#AAEE00</p></div>
+      <div><div style="height:56px;background:#88CC00;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">600</p><p class="ds-token-value">#88CC00</p></div>
+      <div><div style="height:56px;background:#669900;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">700</p><p class="ds-token-value">#669900</p></div>
+      <div><div style="height:56px;background:#446600;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">800</p><p class="ds-token-value">#446600</p></div>
+      <div><div style="height:56px;background:#223300;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">900</p><p class="ds-token-value">#223300</p></div>
+      <div><div style="height:56px;background:#111A00;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">950</p><p class="ds-token-value">#111A00</p></div>
+    </div>
+
+    <!-- Navy Scale -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-3);">Navy — Brand Background</h3>
+    <div style="display:grid;grid-template-columns:repeat(11,1fr);gap:var(--spacing-1);margin-bottom:var(--spacing-8);">
+      <div><div style="height:56px;background:#EEF2F8;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">50</p><p class="ds-token-value">#EEF2F8</p></div>
+      <div><div style="height:56px;background:#D5DEF0;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">100</p><p class="ds-token-value">#D5DEF0</p></div>
+      <div><div style="height:56px;background:#AABDD9;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">200</p><p class="ds-token-value">#AABDD9</p></div>
+      <div><div style="height:56px;background:#7F9BC2;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">300</p><p class="ds-token-value">#7F9BC2</p></div>
+      <div><div style="height:56px;background:#557AAB;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">400</p><p class="ds-token-value">#557AAB</p></div>
+      <div><div style="height:56px;background:#3A5E8E;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">500</p><p class="ds-token-value">#3A5E8E</p></div>
+      <div><div style="height:56px;background:#244572;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">600</p><p class="ds-token-value">#244572</p></div>
+      <div><div style="height:56px;background:#173052;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">700</p><p class="ds-token-value">#173052</p></div>
+      <div style="position:relative;"><div style="height:56px;background:#0D1B2D;border-radius:var(--border-radius-md);border:2px solid var(--color-lime-500);"></div><p class="ds-token-name" style="color:var(--color-lime-500);">800 ★</p><p class="ds-token-value">#0D1B2D</p></div>
+      <div><div style="height:56px;background:#070E18;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">900</p><p class="ds-token-value">#070E18</p></div>
+      <div><div style="height:56px;background:#030710;border-radius:var(--border-radius-md);"></div><p class="ds-token-name">950</p><p class="ds-token-value">#030710</p></div>
+    </div>
+
+    <!-- Text Colours -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-3);">Text Colours</h3>
+    <div class="ds-grid-2" style="margin-bottom:var(--spacing-8);">
+      <div class="card" style="display:flex;flex-direction:column;gap:var(--spacing-3);">
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-primary);font-weight:600;">Primary — #FFFFFF</span><code>--color-text-primary</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-secondary);">Secondary — rgba(255,255,255,0.70)</span><code>--color-text-secondary</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-muted);">Muted — rgba(255,255,255,0.45)</span><code>--color-text-muted</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-disabled);">Disabled — rgba(255,255,255,0.25)</span><code>--color-text-disabled</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-accent);">Accent — #AAEE00</span><code>--color-text-accent</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-text-link);">Link — #BBEE00</span><code>--color-text-link</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-status-success);">Success — #22C55E</span><code>--color-status-success</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-status-warning);">Warning — #F59E0B</span><code>--color-status-warning</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-status-error);">Error — #EF4444</span><code>--color-status-error</code></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;"><span style="color:var(--color-status-info);">Info — #3B82F6</span><code>--color-status-info</code></div>
+      </div>
+      <div class="card" style="background:var(--color-lime-500);display:flex;flex-direction:column;justify-content:center;gap:var(--spacing-3);">
+        <p style="font-size:var(--font-size-xs);font-weight:600;letter-spacing:var(--letter-spacing-widest);text-transform:uppercase;color:var(--color-text-on-accent);opacity:0.6;">Text on Accent Background</p>
+        <p style="color:var(--color-text-on-accent);font-size:var(--font-size-2xl);font-weight:800;font-family:var(--font-family-display);">On-Accent Text</p>
+        <p style="color:var(--color-text-on-accent);font-size:var(--font-size-base);">Use <code style="background:rgba(13,27,45,0.15);color:var(--color-navy-900);border:none;">--color-text-on-accent</code> (#0D1B2D) whenever text sits on the lime brand background.</p>
+      </div>
+    </div>
+
+    <!-- Semantic Backgrounds -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-3);">Semantic Backgrounds</h3>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:var(--spacing-3);margin-bottom:var(--spacing-8);">
+      <div><div style="height:72px;background:var(--color-bg-default);border-radius:var(--border-radius-lg);border:1px solid var(--color-border-default);"></div><p class="ds-token-name">bg-default</p><p class="ds-token-value">#0D1B2D</p></div>
+      <div><div style="height:72px;background:var(--color-bg-subtle);border-radius:var(--border-radius-lg);border:1px solid var(--color-border-default);"></div><p class="ds-token-name">bg-subtle</p><p class="ds-token-value">#070E18</p></div>
+      <div><div style="height:72px;background:var(--color-bg-surface);border-radius:var(--border-radius-lg);border:1px solid var(--color-border-default);"></div><p class="ds-token-name">bg-surface</p><p class="ds-token-value">#173052</p></div>
+      <div><div style="height:72px;background:var(--color-bg-overlay);border-radius:var(--border-radius-lg);border:1px solid var(--color-border-default);"></div><p class="ds-token-name">bg-overlay</p><p class="ds-token-value">#030710</p></div>
+      <div><div style="height:72px;background:var(--color-bg-accent);border-radius:var(--border-radius-lg);"></div><p class="ds-token-name">bg-accent</p><p class="ds-token-value">#AAEE00</p></div>
+    </div>
+  </section>
+  <hr class="ds-divider">
+  <!-- TYPOGRAPHY -->
+  <section class="ds-section">
+    <p class="ds-section-title">Foundations</p>
+    <h2 class="ds-section-heading">Typography</h2>
+    <p class="ds-section-desc">Two brand typefaces — <strong>Plus Jakarta Sans</strong> for display/headings and <strong>Inter</strong> for body UI text.</p>
+
+    <!-- Type Scale -->
+    <div style="display:flex;flex-direction:column;gap:var(--spacing-4);margin-bottom:var(--spacing-10);">
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">8xl / 96px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-8xl);font-weight:800;line-height:1;letter-spacing:-0.05em;color:var(--color-lime-500);">Drav</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">7xl / 72px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-7xl);font-weight:800;line-height:1;letter-spacing:-0.05em;">Dravintel</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">6xl / 60px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-6xl);font-weight:700;line-height:1.1;letter-spacing:-0.025em;">Data Intelligence</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">5xl / 48px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-5xl);font-weight:700;line-height:1.1;">Heading One</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">4xl / 36px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-4xl);font-weight:700;line-height:1.2;">Heading Two</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">3xl / 30px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-3xl);font-weight:600;line-height:1.3;">Heading Three</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">2xl / 24px</span><span style="font-family:var(--font-family-display);font-size:var(--font-size-2xl);font-weight:600;line-height:1.3;">Heading Four</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">xl / 20px</span><span style="font-size:var(--font-size-xl);line-height:1.5;">Body XL — platform overview copy and lead paragraphs</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">base / 16px</span><span style="font-size:var(--font-size-base);color:var(--color-text-secondary);line-height:1.5;">Body — default body text for paragraphs and UI descriptions</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">sm / 14px</span><span style="font-size:var(--font-size-sm);color:var(--color-text-secondary);">Small — supporting text, hints, and secondary labels</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);border-bottom:1px solid var(--color-border-subtle);padding-bottom:var(--spacing-4);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">xs / 12px</span><span style="font-size:var(--font-size-xs);color:var(--color-text-muted);">XS Caption — timestamps, tooltips, legal copy</span></div>
+      <div style="display:flex;align-items:baseline;gap:var(--spacing-6);"><span style="width:120px;font-size:var(--font-size-xs);color:var(--color-text-muted);font-family:var(--font-family-mono);flex-shrink:0;">mono / 14px</span><span style="font-family:var(--font-family-mono);font-size:var(--font-size-sm);color:var(--color-lime-400);">const brand = "DRAVINTEL";</span></div>
+    </div>
+
+    <!-- Font Weights -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Font Weights</h3>
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:var(--spacing-3);">
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:300;font-family:var(--font-family-display);">Aa</p><p class="ds-token-name">Light 300</p></div>
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:400;font-family:var(--font-family-display);">Aa</p><p class="ds-token-name">Regular 400</p></div>
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:500;font-family:var(--font-family-display);">Aa</p><p class="ds-token-name">Medium 500</p></div>
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:600;font-family:var(--font-family-display);">Aa</p><p class="ds-token-name">Semibold 600</p></div>
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:700;font-family:var(--font-family-display);">Aa</p><p class="ds-token-name">Bold 700</p></div>
+      <div class="card" style="text-align:center;padding:var(--spacing-4);"><p style="font-size:var(--font-size-3xl);font-weight:800;color:var(--color-lime-500);font-family:var(--font-family-display);">Aa</p><p class="ds-token-name" style="color:var(--color-lime-500);">ExtraBold 800</p></div>
+    </div>
+  </section>
+  <hr class="ds-divider">
+  <!-- SPACING -->
+  <section class="ds-section">
+    <p class="ds-section-title">Foundations</p>
+    <h2 class="ds-section-heading">Spacing</h2>
+    <p class="ds-section-desc">4 px base grid. All spacing tokens map to <code>--spacing-{n}</code> CSS custom properties.</p>
+    <div style="display:flex;flex-direction:column;gap:var(--spacing-3);margin-bottom:var(--spacing-10);">
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-1</span>
+        <div style="height:16px;background:var(--color-lime-500);width:4px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">4px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-2</span>
+        <div style="height:16px;background:var(--color-lime-500);width:8px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">8px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-4</span>
+        <div style="height:16px;background:var(--color-lime-500);width:16px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">16px — base unit</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-6</span>
+        <div style="height:16px;background:var(--color-lime-600);width:24px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">24px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-8</span>
+        <div style="height:16px;background:var(--color-lime-700);width:32px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">32px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-12</span>
+        <div style="height:16px;background:var(--color-lime-800);width:48px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">48px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-16</span>
+        <div style="height:16px;background:var(--color-navy-600);width:64px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">64px</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:var(--spacing-4);">
+        <span style="width:80px;font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">--spacing-24</span>
+        <div style="height:16px;background:var(--color-navy-500);width:96px;border-radius:2px;"></div>
+        <span style="font-family:var(--font-family-mono);font-size:var(--font-size-xs);color:var(--color-text-muted);">96px</span>
+      </div>
+    </div>
+
+    <!-- Border Radius -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Border Radius</h3>
+    <div style="display:flex;gap:var(--spacing-4);flex-wrap:wrap;margin-bottom:var(--spacing-10);">
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:0;"></div><p class="ds-token-name">none / 0</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:4px;"></div><p class="ds-token-name">sm / 4px</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:8px;"></div><p class="ds-token-name">md / 8px</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:12px;"></div><p class="ds-token-name">lg / 12px</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:16px;"></div><p class="ds-token-name">xl / 16px</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:24px;"></div><p class="ds-token-name">2xl / 24px</p></div>
+      <div style="text-align:center;"><div style="width:64px;height:64px;background:var(--color-bg-surface);border:2px solid var(--color-border-accent);border-radius:9999px;"></div><p class="ds-token-name">full</p></div>
+    </div>
+
+    <!-- Shadows -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Shadows</h3>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--spacing-4);">
+      <div style="text-align:center;"><div style="height:72px;background:var(--color-bg-surface);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-sm);"></div><p class="ds-token-name">--shadow-sm</p></div>
+      <div style="text-align:center;"><div style="height:72px;background:var(--color-bg-surface);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-md);"></div><p class="ds-token-name">--shadow-md</p></div>
+      <div style="text-align:center;"><div style="height:72px;background:var(--color-bg-surface);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-lg);"></div><p class="ds-token-name">--shadow-lg</p></div>
+      <div style="text-align:center;"><div style="height:72px;background:var(--color-bg-surface);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-accent-glow);border:1px solid var(--color-border-accent);"></div><p class="ds-token-name">--shadow-accent-glow</p></div>
+    </div>
+  </section>
+  <hr class="ds-divider">
+  <!-- COMPONENTS -->
+  <section class="ds-section">
+    <p class="ds-section-title">Components</p>
+    <h2 class="ds-section-heading">UI Components</h2>
+    <p class="ds-section-desc">Reusable component styles built entirely on design tokens — swap a token, update everywhere.</p>
+
+    <!-- Buttons -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Buttons</h3>
+    <div class="card" style="margin-bottom:var(--spacing-6);">
+      <div style="display:flex;flex-wrap:wrap;gap:var(--spacing-3);margin-bottom:var(--spacing-6);">
+        <button class="btn btn-primary btn-md">Primary</button>
+        <button class="btn btn-secondary btn-md">Secondary</button>
+        <button class="btn btn-ghost btn-md">Ghost</button>
+        <button class="btn btn-danger btn-md">Danger</button>
+        <button class="btn btn-link btn-md">Link →</button>
+        <button class="btn btn-primary btn-md" disabled>Disabled</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:var(--spacing-3);align-items:center;">
+        <button class="btn btn-primary btn-sm">Small</button>
+        <button class="btn btn-primary btn-md">Medium</button>
+        <button class="btn btn-primary btn-lg">Large</button>
+        <button class="btn btn-primary btn-xl">XLarge</button>
+      </div>
+    </div>
+
+    <!-- Badges -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Badges</h3>
+    <div class="card" style="display:flex;flex-wrap:wrap;gap:var(--spacing-3);margin-bottom:var(--spacing-6);">
+      <span class="badge badge-accent">Accent</span>
+      <span class="badge badge-default">Default</span>
+      <span class="badge badge-success">Success</span>
+      <span class="badge badge-warning">Warning</span>
+      <span class="badge badge-error">Error</span>
+      <span class="badge badge-info">Info</span>
+    </div>
+
+    <!-- Tags -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Tags</h3>
+    <div class="card" style="display:flex;flex-wrap:wrap;gap:var(--spacing-2);margin-bottom:var(--spacing-6);">
+      <span class="tag tag-accent">Design Tokens</span>
+      <span class="tag">CSS Variables</span>
+      <span class="tag">Components</span>
+      <span class="tag">Brand System</span>
+      <span class="tag">WCAG AA</span>
+    </div>
+
+    <!-- Alerts -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Alerts</h3>
+    <div style="display:flex;flex-direction:column;gap:var(--spacing-3);margin-bottom:var(--spacing-6);">
+      <div class="alert alert-accent">Design system successfully initialised for Dravintel.</div>
+      <div class="alert alert-success">All components are accessible and WCAG AA compliant.</div>
+      <div class="alert alert-warning">Ensure colour contrast meets 4.5:1 for body text.</div>
+      <div class="alert alert-error">Token reference broken — check your CSS custom property name.</div>
+      <div class="alert alert-info">Design tokens are exported as JSON and CSS custom properties.</div>
+    </div>
+
+    <!-- Cards -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Cards</h3>
+    <div class="ds-grid-3" style="margin-bottom:var(--spacing-6);">
+      <div class="card">
+        <div class="card-header"><p class="card-title">Standard Card</p><p class="card-subtitle">Default surface elevation</p></div>
+        <p class="card-body" style="font-size:var(--font-size-sm);">Cards use <code>--color-bg-surface</code> and a subtle border to lift content from the page background.</p>
+        <div class="card-footer"><button class="btn btn-ghost btn-sm">Learn more</button></div>
+      </div>
+      <div class="card card-accent">
+        <div class="card-header"><p class="card-title" style="color:var(--color-lime-400);">Accent Card</p><p class="card-subtitle">Top border highlight</p></div>
+        <p class="card-body" style="font-size:var(--font-size-sm);">Add <code>.card-accent</code> to draw attention with a lime border on the top edge.</p>
+        <div class="card-footer"><button class="btn btn-primary btn-sm">Get started</button></div>
+      </div>
+      <div class="card card-interactive">
+        <div class="card-header"><p class="card-title">Interactive Card</p><p class="card-subtitle">Hover for glow effect</p></div>
+        <p class="card-body" style="font-size:var(--font-size-sm);">Add <code>.card-interactive</code> for the lime glow hover state — used for selectable items.</p>
+        <div class="card-footer"><span class="badge badge-accent">Hover me</span></div>
+      </div>
+    </div>
+
+    <!-- Inputs -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Form Inputs</h3>
+    <div class="ds-grid-2" style="margin-bottom:var(--spacing-6);">
+      <div class="input-wrapper">
+        <label class="input-label">Email address</label>
+        <input class="input" type="email" placeholder="hello@dravintel.com">
+        <span class="input-hint">We'll never share your email.</span>
+      </div>
+      <div class="input-wrapper">
+        <label class="input-label">API Key <span style="color:var(--color-status-error)">*</span></label>
+        <input class="input input-error" type="text" placeholder="drv_live_••••••••">
+        <span class="input-error-msg">Invalid API key format.</span>
+      </div>
+    </div>
+
+    <!-- Avatars + Progress -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Avatars &amp; Progress</h3>
+    <div class="card" style="display:flex;gap:var(--spacing-8);align-items:center;flex-wrap:wrap;margin-bottom:var(--spacing-6);">
+      <div style="display:flex;align-items:center;gap:var(--spacing-3);">
+        <span class="avatar avatar-sm avatar-accent">DV</span>
+        <span class="avatar avatar-md">DV</span>
+        <span class="avatar avatar-lg avatar-accent">DV</span>
+        <span class="avatar avatar-xl">DV</span>
+      </div>
+      <div style="flex:1;min-width:200px;">
+        <div style="display:flex;justify-content:space-between;margin-bottom:var(--spacing-2);"><span style="font-size:var(--font-size-xs);color:var(--color-text-muted);">Brand adoption</span><span style="font-size:var(--font-size-xs);color:var(--color-lime-500);font-weight:600;">78%</span></div>
+        <div class="progress"><div class="progress-bar" style="width:78%;"></div></div>
+        <div style="display:flex;justify-content:space-between;margin-top:var(--spacing-3);margin-bottom:var(--spacing-2);"><span style="font-size:var(--font-size-xs);color:var(--color-text-muted);">Token coverage</span><span style="font-size:var(--font-size-xs);color:var(--color-lime-500);font-weight:600;">95%</span></div>
+        <div class="progress"><div class="progress-bar" style="width:95%;"></div></div>
+      </div>
+    </div>
+
+    <!-- Skeleton -->
+    <h3 style="font-size:var(--font-size-sm);font-weight:600;color:var(--color-text-secondary);letter-spacing:var(--letter-spacing-wider);text-transform:uppercase;margin-bottom:var(--spacing-4);">Skeleton Loader</h3>
+    <div class="card" style="display:flex;gap:var(--spacing-4);align-items:flex-start;">
+      <div class="skeleton" style="width:48px;height:48px;border-radius:var(--border-radius-full);flex-shrink:0;"></div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:var(--spacing-2);">
+        <div class="skeleton" style="height:16px;width:60%;border-radius:var(--border-radius-md);"></div>
+        <div class="skeleton" style="height:12px;width:40%;border-radius:var(--border-radius-md);"></div>
+        <div class="skeleton" style="height:12px;width:80%;border-radius:var(--border-radius-md);"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="text-align:center;padding:var(--spacing-16) 0 var(--spacing-8);border-top:1px solid var(--color-border-subtle);margin-top:var(--spacing-8);">
+    <div style="display:flex;align-items:center;justify-content:center;gap:var(--spacing-3);margin-bottom:var(--spacing-3);">
+      <div class="ds-logo-icon"><span style="display:block;background:var(--color-lime-500);border-radius:2px;width:5px;height:12px;"></span><span style="display:block;background:var(--color-lime-500);border-radius:2px;width:5px;height:20px;"></span></div>
+      <span style="font-family:var(--font-family-display);font-weight:700;font-size:var(--font-size-base);letter-spacing:var(--letter-spacing-wide);"><span style="color:var(--color-lime-500);">DRAV</span>INTEL</span>
+    </div>
+    <p style="color:var(--color-text-muted);font-size:var(--font-size-xs);">Dravintel Design System v1.0.0 — Design tokens, typography, and UI components.</p>
+  </footer>
+</main>
+
+</body>
+</html>

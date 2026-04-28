@@ -1,0 +1,29 @@
+{
+  "motion": {
+    "duration": {
+      "instant":  { "value": "0ms",    "description": "Instant — no animation" },
+      "fast":     { "value": "100ms",  "description": "Fast — micro interactions (toggle, checkbox)" },
+      "normal":   { "value": "200ms",  "description": "Normal — hover, button feedback" },
+      "moderate": { "value": "300ms",  "description": "Moderate — panel, tooltip show/hide" },
+      "slow":     { "value": "400ms",  "description": "Slow — modal entrance" },
+      "slower":   { "value": "600ms",  "description": "Slower — page transitions" },
+      "crawl":    { "value": "1000ms", "description": "Crawl — skeleton loaders" }
+    },
+    "easing": {
+      "linear":       { "value": "linear",                      "description": "No easing — spinners, progress bars" },
+      "ease-in":      { "value": "cubic-bezier(0.4, 0, 1, 1)",  "description": "Ease in — elements leaving the screen" },
+      "ease-out":     { "value": "cubic-bezier(0, 0, 0.2, 1)",  "description": "Ease out — elements entering the screen" },
+      "ease-in-out":  { "value": "cubic-bezier(0.4, 0, 0.2, 1)","description": "Ease in-out — elements moving on screen" },
+      "spring":       { "value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "description": "Spring — bouncy micro interactions" },
+      "decelerate":   { "value": "cubic-bezier(0, 0, 0, 1)",    "description": "Decelerate — content entering" },
+      "accelerate":   { "value": "cubic-bezier(1, 0, 1, 0)",    "description": "Accelerate — content leaving" }
+    },
+    "transition": {
+      "color":     { "value": "color {motion.duration.normal} {motion.easing.ease-in-out}", "description": "Text colour transitions" },
+      "all":       { "value": "all {motion.duration.normal} {motion.easing.ease-in-out}",   "description": "All properties — avoid overuse" },
+      "transform": { "value": "transform {motion.duration.moderate} {motion.easing.ease-out}", "description": "Positional transitions" },
+      "opacity":   { "value": "opacity {motion.duration.moderate} {motion.easing.ease-out}", "description": "Fade in/out" },
+      "shadow":    { "value": "box-shadow {motion.duration.normal} {motion.easing.ease-out}", "description": "Elevation changes" }
+    }
+  }
+}

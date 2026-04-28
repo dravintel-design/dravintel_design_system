@@ -1,0 +1,20 @@
+{
+  "border": {
+    "width": {
+      "none":   { "value": "0px",   "description": "No border" },
+      "thin":   { "value": "1px",   "description": "Thin — default" },
+      "medium": { "value": "2px",   "description": "Medium — emphasis" },
+      "thick":  { "value": "4px",   "description": "Thick — active indicator" }
+    },
+    "radius": {
+      "none":   { "value": "0px",    "description": "No rounding" },
+      "sm":     { "value": "4px",    "description": "SM — subtle rounding (chips)" },
+      "md":     { "value": "8px",    "description": "MD — standard (buttons, inputs)" },
+      "lg":     { "value": "12px",   "description": "LG — cards, panels" },
+      "xl":     { "value": "16px",   "description": "XL — large cards" },
+      "2xl":    { "value": "24px",   "description": "2XL — hero sections" },
+      "3xl":    { "value": "32px",   "description": "3XL — floating elements" },
+      "full":   { "value": "9999px", "description": "Full — pills, avatars, badges" }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "spacing": {
+    "0":    { "value": "0px",    "description": "Zero spacing" },
+    "px":   { "value": "1px",    "description": "1px — hairline" },
+    "0.5":  { "value": "2px",    "description": "2px — micro" },
+    "1":    { "value": "4px",    "description": "4px — XS" },
+    "1.5":  { "value": "6px",    "description": "6px" },
+    "2":    { "value": "8px",    "description": "8px — SM" },
+    "2.5":  { "value": "10px",   "description": "10px" },
+    "3":    { "value": "12px",   "description": "12px" },
+    "3.5":  { "value": "14px",   "description": "14px" },
+    "4":    { "value": "16px",   "description": "16px — MD (base unit)" },
+    "5":    { "value": "20px",   "description": "20px" },
+    "6":    { "value": "24px",   "description": "24px — LG" },
+    "7":    { "value": "28px",   "description": "28px" },
+    "8":    { "value": "32px",   "description": "32px — XL" },
+    "9":    { "value": "36px",   "description": "36px" },
+    "10":   { "value": "40px",   "description": "40px — 2XL" },
+    "11":   { "value": "44px",   "description": "44px — min touch target" },
+    "12":   { "value": "48px",   "description": "48px — 3XL" },
+    "14":   { "value": "56px",   "description": "56px" },
+    "16":   { "value": "64px",   "description": "64px — section gap" },
+    "20":   { "value": "80px",   "description": "80px" },
+    "24":   { "value": "96px",   "description": "96px — large section" },
+    "28":   { "value": "112px",  "description": "112px" },
+    "32":   { "value": "128px",  "description": "128px — hero padding" },
+    "36":   { "value": "144px",  "description": "144px" },
+    "40":   { "value": "160px",  "description": "160px" },
+    "48":   { "value": "192px",  "description": "192px" },
+    "56":   { "value": "224px",  "description": "224px" },
+    "64":   { "value": "256px",  "description": "256px — max narrow content" }
+  }
+}
